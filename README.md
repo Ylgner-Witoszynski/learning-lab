@@ -1,108 +1,55 @@
-# 🌱 Meus Estudos em Programação
+# 🌱 Learning Lab — programação na prática
 
-Bem-vindo(a)!  
-Este repositório foi criado por **Ylgner Witoszynski Santana** para documentar minha jornada de aprendizado em **desenvolvimento web e tecnologia**.  
-Aqui você encontrará **códigos comentados**, **anotações**, **mini projetos** e exemplos práticos que podem ajudar outras pessoas que também estão começando na área.  
+> **Do primeiro HTML a projetos completos: um passo de cada vez.**
+>
+> Este é meu laboratório aberto de estudos em programação. Aqui compartilho exemplos, exercícios e projetos que acompanham minha evolução — e que podem ajudar você a praticar também.
 
----
-
-## 🧭 Objetivo
-Este espaço tem como propósito:
-- Consolidar meu aprendizado com exercícios e projetos reais;
-- Ajudar iniciantes a entender conceitos fundamentais de programação;
-- Servir como portfólio de evolução pessoal.
+⭐ **Encontrou algo útil?** Deixe uma estrela e compartilhe o repositório com alguém que esteja começando. Cada visita ajuda este material a chegar a mais pessoas.
 
 ---
 
-## 🧩 Tecnologias Estudadas
-Atualmente estudo e pratico as seguintes tecnologias:
+## 🚀 Escolha uma trilha
 
-- 🟧 **HTML5** – Estruturação de páginas web  
-- 🟦 **CSS3** – Estilização e responsividade  
-- 🟨 **JavaScript** – Lógica, funções e interatividade  
-- ⚛️ **React** – Criação de interfaces dinâmicas  
-- 🧠 **Git e GitHub** – Controle de versão e colaboração  
+| Trilha | O que você encontra |
+| --- | --- |
+| [HTML5](./Fundamentos%20HTML/) | Estrutura de páginas, formulários, semântica e acessibilidade |
+| [Desafios de HTML](./Fundamentos%20HTML/Desafios%20HTML/) | Exercícios progressivos, do perfil profissional ao portal de tecnologia |
+| [CSS3](./Fundamentos%20Css/) | Seletores, cores, tipografia, box model, layouts e projetos |
+| [JavaScript — módulo 1](./Fundamentos%20JS%201/) | Lógica, condicionais, repetições e primeiros exercícios na web |
+| [JavaScript — módulo 2](./Fundamentos%20JS%202/) | Arrays, funções, objetos e exercícios de lógica |
+| [JavaScript — módulo 3](./Fundamentos%20JS%203/) | DOM, eventos e formulários interativos |
+| [Python](./Python%201/) | Fundamentos da linguagem, estruturas de controle e prática |
+| [Outros desafios](./Desafios/) | Projetos curtos para colocar os conceitos em uso |
 
----
+## 🧭 Como aproveitar o repositório
 
-## 📂 Estrutura do Repositório
-A organização das pastas segue uma lógica didática, separando cada linguagem e seus respectivos exemplos.
+1. Escolha uma trilha e abra os exemplos na ordem que fizer sentido para você.
+2. Leia os enunciados, tente resolver os exercícios e use as soluções para revisar.
+3. Abra os arquivos HTML no navegador ou explore o código no seu editor.
+4. Adapte os exemplos e experimente suas próprias ideias.
 
-Cada pasta contém:
-- 🧾 **Exemplos de código comentados**  
-- 📘 **Explicações passo a passo**  
-- 🧩 **Desafios para praticar**
+Para ter uma cópia local:
 
----
+```bash
+git clone https://github.com/Ylgner-Witoszynski/learning-lab.git
+cd learning-lab
+```
 
-## 🚀 Como Usar
-Se quiser explorar o conteúdo, siga os passos:
+## 🎯 O propósito do Learning Lab
 
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/YlgnerSantana/aprendendo-programacao.git
+- Registrar minha jornada de aprendizado em desenvolvimento web e tecnologia;
+- Transformar conceitos em prática por meio de exemplos e projetos;
+- Compartilhar um ponto de partida para quem também está aprendendo.
 
-2.Acesse a pasta desejada:
+## 🤝 Vamos aprender juntos?
 
-bash
-cd aprendendo-programacao/JavaScript/01-variaveis-e-tipos
+Sugestões e melhorias são bem-vindas. Você pode abrir uma issue, fazer um fork ou enviar um pull request. Se algum exercício ajudar nos seus estudos, conte o que você construiu!
 
-3.Abra os arquivos no VS Code para ver os exemplos e comentários.
+## 🧑‍💻 Sobre mim
 
----
+**Ylgner Witoszynski Santana** — graduado em Ciência da Computação (UNINOVE), em transição para a área de tecnologia.
 
-💡 Dica
-Se você também está aprendendo programação, pode:
+- [LinkedIn](https://www.linkedin.com/in/ylgner-witoszynski-santana-613a631a1/)
+- [GitHub](https://github.com/Ylgner-Witoszynski)
 
-Ler os comentários dentro dos códigos;
-
-Adaptar os exemplos para seus próprios testes;
-
-Criar seus próprios exercícios a partir das ideias aqui.
-
----
-
-### 🤝 Contribua
-
-Quer colaborar com melhorias ou novos exemplos?
-Sinta-se à vontade para:
-
-Abrir uma issue com sugestões;
-
-Fazer um fork e enviar um pull request;
-
-Compartilhar ideias didáticas.
-
----
-
-### 🧑‍💻 Autor
-Ylgner Witoszynski Santana
-
-📘 Graduado em Ciência da Computação (UNINOVE)
-
-🚀 Em transição de carreira para a área de tecnologia
-
-💻 Experiência com HTML5, CSS3, JavaScript, React e Git
-
-📎 Conecte-se comigo:
-
-LinkedIn: https://www.linkedin.com/in/ylgner-witoszynski-santana-613a631a1/
-
-GitHub: https://github.com/Ylgner-Witoszynski
-
----
-
-### 🏁 Status
-
-📅 Última atualização: Agosto de 2026
-
-📚 Em constante evolução — novos conteúdos serão adicionados conforme meus estudos avançam.
-
----
-
-
-
-
-
-
-
+📚 **Em evolução contínua.** Novos exemplos e desafios entram conforme avanço nos estudos.
