@@ -12,7 +12,6 @@
 
 | Trilha | O que você encontra |
 | --- | --- |
-| [HTML5](./Fundamentos%20HTML/) · [nota do Dia 06](./Fundamentos%20HTML/Anotacoes/Dia-06-HTML5-CSS3.md) | Estrutura de páginas, formulários, semântica e acessibilidade |
 | [Desafios de HTML](./Fundamentos%20HTML/Desafios%20HTML/) | Exercícios progressivos, do perfil profissional ao portal de tecnologia |
 | [CSS3](./Fundamentos%20Css/) | Seletores, cores, tipografia, box model, layouts e projetos |
 | [JavaScript — módulo 1](./Fundamentos%20JS%201/) | Lógica, condicionais, repetições e primeiros exercícios na web |
