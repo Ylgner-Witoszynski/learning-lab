@@ -44,7 +44,7 @@ Sugestões e melhorias são bem-vindas. Você pode abrir uma issue, fazer um for
 
 ## 🧑‍💻 Sobre mim
 
-**Ylgner Witoszynski Santana** — estudante de Ciência da Computação na UNINOVE, em formação para atuar com desenvolvimento de software.
+**Ylgner Witoszynski Santana** — graduado em Ciência da Computação pela UNINOVE em dezembro de 2025, em busca de oportunidade júnior em desenvolvimento de software.
 
 - [LinkedIn](https://www.linkedin.com/in/ylgner-witoszynski-santana-613a631a1/)
 - [GitHub](https://github.com/Ylgner-Witoszynski)
