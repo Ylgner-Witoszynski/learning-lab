@@ -1,10 +1,8 @@
 # 🌱 Learning Lab — programação na prática
 
-> **Do primeiro HTML a projetos completos: um passo de cada vez.**
+> **Exercícios e projetos para registrar minha evolução em programação.**
 >
-> Este é meu laboratório aberto de estudos em programação. Aqui compartilho exemplos, exercícios e projetos que acompanham minha evolução — e que podem ajudar você a praticar também.
-
-⭐ **Encontrou algo útil?** Deixe uma estrela e compartilhe o repositório com alguém que esteja começando. Cada visita ajuda este material a chegar a mais pessoas.
+> Este repositório reúne exemplos de estudo em HTML, CSS, JavaScript e Python, organizados por trilhas. A proposta é consultar os arquivos, praticar os conceitos e acompanhar o que venho aprendendo.
 
 ---
 
@@ -46,7 +44,7 @@ Sugestões e melhorias são bem-vindas. Você pode abrir uma issue, fazer um for
 
 ## 🧑‍💻 Sobre mim
 
-**Ylgner Witoszynski Santana** — graduado em Ciência da Computação (UNINOVE), em transição para a área de tecnologia.
+**Ylgner Witoszynski Santana** — estudante de Ciência da Computação na UNINOVE, em formação para atuar com desenvolvimento de software.
 
 - [LinkedIn](https://www.linkedin.com/in/ylgner-witoszynski-santana-613a631a1/)
 - [GitHub](https://github.com/Ylgner-Witoszynski)
